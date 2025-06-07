@@ -1,37 +1,96 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Template - Utilizar como modelo</title>
+    <title>CatDog - Horário de Atendimento</title>
     <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        .texto-grande {
+            font-size: 24px;
+            line-height: 1;
+        }
+        .icones {
+            font-size: 48px;
+        }
+        table tbody tr:nth-child(even) td{
+            background-color: #82d0fd;
+        }
+        table thead{
+            background-color: #82d0fd;
+        }
+    </style>
 </head>
+
 <body>
     <div class="wrapper">
         <div class="menu">
-            <!-- Aqui vai o seu menu -->
             <ul>
-                <li><a href="#">Link</a></li>
+                <img src="images/png-clipart-cat-silhouette-drawing-cat-white-mammal-thumbnail-removebg-preview.png" width="80" alt="" style="display: block; margin: auto;">
+                <li><a href="template.html"><b>Página Principal</b></a></li>
+                <li><a href="about.html"><b>Sobre a clínica</b></a></li>
+                <li><a href="hours.html"><b>Horário de Atendimento</b></a></li>
+                <li><a href="contact.html"><b>Contato</b></a></li>
             </ul>
         </div>
 
         <div class="main">
-            <div class="header">
-                Header
-                <!-- Aqui vai o seu header -->
+            <div class="header" style="display: block; margin: auto;">
+                <img src="images/CatDog.webp" width="300" alt="" style="margin: auto;">
+                <p style="color: rgb(238, 255, 2); text-align: center;"><strong>MEDICINA VETERINÁRIA</strong></p>
             </div>
-    
+
             <div class="content">
-                Content
-                <!-- Aqui vai o seu conteúdo -->
+                <h1>Clínica Veterinária CatDog: Cuidando com Amor do Seu Melhor Amigo!</h1>
+                <h2>Na CatDog, entendemos que cães e gatos são mais do que animais de estimação – são família.
+                    Nossa clínica oferece atendimento veterinário completo,
+                    compassivo e personalizado para o seu companheiro de quatro patas.</h2>
+                <p class="texto-grande">Com equipamentos modernos, profissionais dedicados e um ambiente acolhedor, proporcionamos:
+                <ul class="texto-grande">
+                    <li>Consultas de rotina e exames preventivos</li>
+                    <li>Vacinação e controle de parasitas</li>
+                    <li>Cirurgias e internação supervisionada</li>
+                    <li>Atendimento de urgência e orientação nutricional</li>
+                </ul>
+                </p>
+                <blockquote class="texto-grande"><i><strong>Seja um latido animado ou um ronronar delicado, na CatDog cada paciente recebe
+                            atenção individualizada e carinho.
+                            Seu pet merece o melhor – e nós entregamos com dedicação.</strong></i></blockquote>
+                <p class="texto-grande"><strong>CatDog</strong>: Onde o bem-estar do seu amigo é a nossa maior prioridade.
+                    Agende sua visita e venha nos conhecer!</p>
+                    <img src="images/dog-removebg-preview.png" alt="" width="150">
             </div>
-    
+
             <div class="footer">
-                Footer
-                <!-- Aqui vai o seu rodapé -->
+                <hr />
+                <ul class="texto-grande">
+                    <li><strong>Av. dos Animais, 1000 – Bairro Pet Friendly</strong></li>
+                    <li><strong>Emergências 24h: (21) 4002-8922</strong></li>
+                    <li><strong>Horário: Seg-Sex: 7h às 22h | Sáb/Dom: 8h às 18h</strong></li>
+                </ul>
+                <table>
+                    <tfoot>
+                    <tr>
+                        <td class="icones"><i class="fa fa-instagram" style="color: blue;"></i></td>
+                        <td class="texto-grande"><strong><u><a
+                                        href="https://instagram.com">@CatDogMedVet</a></u></strong></td>
+                    </tr>
+                    </tfoot>
+                    <tfoot>
+                    <tr>
+                        <td class="icones"><i class="fa fa-whatsapp" style="color: green;"></i></td>
+                        <td class="texto-grande"><strong><u><a href="(00)90000-0000">Whatsapp</a></u></strong></td>
+                    </tr>
+                    </tfoot>
+                </table>
+                <blockquote class="texto-grande"><i><strong>- Sua paz começa quando a saúde do seu pet está em boas
+                            patas!</strong></i></blockquote>
             </div>
         </div>
     </div>
 </body>
+
 </html>
