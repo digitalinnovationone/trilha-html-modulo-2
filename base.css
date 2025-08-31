@@ -36,3 +36,21 @@ body {
     background-color: rgb(99, 56, 240);
     min-height: 150px;
 }
+            <div class="content">
+                <h2>Clínica veterinária</h2>
+                <img src="img/logo-pata-viva-ilustracao.png">
+                <p>Cuidando de quem nunca te abandona</p>
+              </div>   
+            </div>
+            <div class="footer">
+                <img src="img/logo-pata-viva.png">
+                <h3>Fale Conosco</h3>
+                <address>(21) 99123-4567<br>
+                         (21) 3612-3456<br>
+                         contato@clinicapataviva.com
+                </address>
+            </div>
+        </div>
+    </div> 
+</body>
+</html>
