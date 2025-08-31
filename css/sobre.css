@@ -22,7 +22,7 @@ body {
 }
 .menu {
     width: 15%;
-    background-color: rgb(228, 255, 242);
+    background-color: rgb(255, 255, 255);
     padding: 10px 20px 0px;
     text-align: left;
 }
@@ -49,38 +49,42 @@ a {
     color:rgb(255, 255, 255);
 }
 .header {
-    background-color: rgb(228, 255, 242);
+    background-color: rgb(255, 255, 255);
     min-height: 100px;
 }
 .header img {
     width: 150px;
 }
 .content {
-    background-color: rgb(228, 255, 242);
+    background-color: rgb(255, 255, 255);
     min-height: 300px;
     padding: 20px;
 }
+.content h1 {
+    color:rgb(20, 102, 98);
+    font-family: "Ubuntu", sans-serif;
+}
 .content h2 {
     display: block;
-    color: rgb(51, 139, 103);
+    color: rgb(20, 102, 98);
     text-align: center;
     font-family: "Ubuntu", sans-serif;
-    font-size: 28px;
+    font-size: 25px;
 }
 .content img {
     display: block;
     margin: 0 auto;
-    width: 260px;
+    width: 400px;
 }
 .content p {
     display: block;
     color:rgb(20, 102, 98);
-    text-align: center;
-    font-size: 18px;
+    text-align: justify;
+    font-size: 17px;
     font-family: "Open Sans", sans-serif;
 }
 .footer {
-    background-color: rgb(228, 255, 242);
+    background-color: rgb(255, 255, 255);
     min-height: 150px;
 }
 .footer img {
