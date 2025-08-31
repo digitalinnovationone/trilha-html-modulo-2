@@ -49,12 +49,13 @@ ul {
     width: 150px;
 }
 .content {
-    background-color: rgb(178, 230, 236);
+    background-color: rgb(255, 255, 255);
     min-height: 300px;
     padding: 20px;
 }
 .content h2 {
     display: block;
+    color: rgb(51, 139, 103);
     text-align: center;
     font-family: "Ubuntu", sans-serif;
     font-size: 28px;
@@ -66,12 +67,13 @@ ul {
 }
 .content p {
     display: block;
+    color:rgb(20, 102, 98);
     text-align: center;
     font-size: 18px;
     font-family: "Open Sans", sans-serif;
 }
 .footer {
-    background-color: rgb(99, 56, 240);
+    background-color: rgb(228, 255, 242);
     min-height: 150px;
 }
 .footer img {
@@ -81,11 +83,13 @@ ul {
     margin-bottom: 0 auto;
 }
 .footer h3 {
+    color:rgb(20, 102, 98);
     text-align: center;
     font-size: 18px;
     font-family: "Ubuntu", sans-serif;
 }
 .footer p {
+    color:rgb(20, 102, 98);
     text-align: center;
     font-size: 13px;
     font-family: "Open Sans", sans-serif;
