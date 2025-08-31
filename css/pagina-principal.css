@@ -29,6 +29,9 @@ body {
 ul {
     list-style-type: none;
 }
+a { 
+    text-decoration: none;
+}
 .botao {
     display: block;
     border: 1px solid rgb(51, 139, 103);
