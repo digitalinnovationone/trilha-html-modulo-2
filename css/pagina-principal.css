@@ -22,7 +22,7 @@ body {
 }
 .menu {
     width: 15%;
-    background-color: rgb(228, 255, 242);
+    background-color: rgb(255, 255, 255);
     padding: 10px 20px 0px;
     text-align: left;
 }
@@ -34,7 +34,6 @@ a {
 }
 .botao {
     display: block;
-    border: 1px solid rgb(133, 233, 191);
     border-radius: 13px;
     background-color: rgb(255, 255, 255);
     margin: 10px;
@@ -49,14 +48,14 @@ a {
     color:rgb(255, 255, 255);
 }
 .header {
-    background-color: rgb(228, 255, 242);
+    background-color: rgb(255, 255, 255);
     min-height: 100px;
 }
 .header img {
     width: 150px;
 }
 .content {
-    background-color: rgb(228, 255, 242);
+    background-color: rgb(255, 255, 255);
     min-height: 300px;
     padding: 20px;
 }
@@ -80,7 +79,7 @@ a {
     font-family: "Open Sans", sans-serif;
 }
 .footer {
-    background-color: rgb(228, 255, 242);
+    background-color: rgb(255, 255, 255);
     min-height: 150px;
 }
 .footer img {
