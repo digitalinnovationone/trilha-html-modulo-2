@@ -1,0 +1,119 @@
+  @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+html, body {
+    margin: 0;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: aquamarine;
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+.menu {
+    width: 15%;
+    background-color: rgb(255, 255, 255);
+    padding: 10px 20px 0px;
+    text-align: left;
+}
+ul {
+    list-style-type: none;
+}
+.linkMenu {
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    text-decoration: none;
+    background-color: rgb(20, 102, 98);
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+}
+.linkMenu:hover {
+    background-color: #45a049;
+}
+.header {
+    background-color: rgb(255, 255, 255);
+    min-height: 100px;
+}
+.header img {
+    width: 150px;
+}
+.content {
+    background-color: rgb(255, 255, 255);
+    min-height: 300px;
+    padding: 20px;
+}
+.content h1 {
+    color: #45a049;
+    font-family: "Ubuntu", sans-serif;
+}
+.content h2 {
+    color: rgb(20, 102, 98);
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+    font-size: 25px;
+}
+.content h3 {
+    color: rgb(20, 102, 98);
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+    font-size: 20px;
+}
+.content p {
+    color:rgb(20, 102, 98);
+    text-align: justify;
+    font-size: 17px;
+    font-family: "Open Sans", sans-serif;
+}
+table {
+    width: 90%;
+    border-collapse: collapse;
+    border: 1px solid rgb(20, 102, 98);
+}
+th, td {
+    text-align: center;
+    font-size: 15px;
+    font-family: "Open Sans", sans-serif;
+}
+th {
+    background-color: rgb(178, 218, 194);
+    color: rgb(0, 0, 0);
+}
+.footer {
+    background-color: rgb(255, 255, 255);
+    min-height: 150px;
+}
+.footer img {
+    display: block;
+    margin: 0 auto;
+    width: 160px;
+    margin-bottom: 0 auto;
+}
+.footer h3 {
+    color:rgb(20, 102, 98);
+    text-align: center;
+    font-size: 18px;
+    font-family: "Ubuntu", sans-serif;
+}
+.footer p {
+    color:rgb(20, 102, 98);
+    text-align: center;
+    font-size: 13px;
+    font-family: "Open Sans", sans-serif;
+}
