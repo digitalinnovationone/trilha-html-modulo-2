@@ -29,22 +29,23 @@ body {
 ul {
     list-style-type: none;
 }
-.botao {
+.linkMenu {
     display: block;
-    border-radius: 13px;
-    background-color: rgb(255, 255, 255);
-    margin: 10px;
-    padding: 4px;
-    color:rgb(20, 102, 98);
-    font-size: 16px;
-    font-weight: bold;
-    font-family: "Open Sana", sans-serif;
+    margin: 0 auto;
+    padding: 10px;
+    margin-bottom: 10px;
     text-align: center;
     text-decoration: none;
+    background-color: rgb(20, 102, 98);
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
 }
-.botao:hover {
-    background-color: rgb(61, 146, 146);
-    color:rgb(255, 255, 255);
+.linkMenu:hover {
+    background-color: #45a049;
 }
 .header {
     background-color: rgb(255, 255, 255);
@@ -59,18 +60,16 @@ ul {
     padding: 20px;
 }
 .content h1 {
-    color:rgb(20, 102, 98);
+    color: #45a049;
     font-family: "Ubuntu", sans-serif;
 }
 .content h2 {
-    display: block;
     color: rgb(20, 102, 98);
     text-align: center;
     font-family: "Ubuntu", sans-serif;
     font-size: 25px;
 }
 .content p {
-    display: block;
     color:rgb(20, 102, 98);
     text-align: justify;
     font-size: 17px;

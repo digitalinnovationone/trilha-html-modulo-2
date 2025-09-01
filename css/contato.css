@@ -29,22 +29,23 @@ body {
 ul {
     list-style-type: none;
 }
-.botao {
+.linkMenu {
     display: block;
-    border-radius: 13px;
-    background-color: rgb(255, 255, 255);
-    margin: 10px;
-    padding: 4px;
-    color:rgb(20, 102, 98);
-    font-size: 16px;
-    font-weight: bold;
-    font-family: "Open Sana", sans-serif;
+    margin: 0 auto;
+    padding: 10px;
+    margin-bottom: 10px;
     text-align: center;
     text-decoration: none;
+    background-color: rgb(20, 102, 98);
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
 }
-.botao:hover {
-    background-color: rgb(61, 146, 146);
-    color:rgb(255, 255, 255);
+.linkMenu:hover{
+    background-color: #45a049;
 }
 .header {
     background-color: rgb(255, 255, 255);
@@ -59,7 +60,7 @@ ul {
     padding: 20px;
 }
 .content h1 {
-    color:rgb(20, 102, 98);
+    color: #45a049;
     font-family: "Ubuntu", sans-serif;
 }
 .content h2 {
@@ -69,26 +70,70 @@ ul {
     font-family: "Ubuntu", sans-serif;
     font-size: 25px;
 }
-.content p {
-    display: block;
-    color:rgb(20, 102, 98);
-    text-align: justify;
-    font-size: 17px;
+.content h3 {
+     color:rgb(20, 102, 98);
+    text-align: center;
+    font-size: 16px;
     font-family: "Open Sans", sans-serif;
 }
-table {
-    width: 90%;
-    border-collapse: collapse;
-    border: 1px solid rgb(20, 102, 98);
-}
-th, td {
+.content p {
+    color:rgb(20, 102, 98);
     text-align: center;
     font-size: 15px;
     font-family: "Open Sans", sans-serif;
 }
-th {
-    background-color: rgb(178, 218, 194);
-    color: rgb(0, 0, 0);
+iframe {
+    display: block;
+    margin: 0 auto;
+}
+form {
+    width: 510px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #f9f9f9;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-family: "Open Sans", sans-serif;
+    color: rgb(73, 124, 100);
+    text-align: center;
+}
+input {
+    width: 500px;
+    padding: 5px;
+    margin-bottom: 30px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+textarea {
+    width: 500px;
+    height: 150px;
+    padding: 5px;
+    margin-bottom: 30px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+button {
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: rgb(20, 102, 98);
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+}
+button:hover{
+    background-color: #45a049;
 }
 .footer {
     background-color: rgb(255, 255, 255);
