@@ -76,8 +76,19 @@ ul {
     font-size: 17px;
     font-family: "Open Sans", sans-serif;
 }
-.table {
-
+table {
+    width: 90%;
+    border-collapse: collapse;
+    border: 1px solid rgb(20, 102, 98);
+}
+th, td {
+    text-align: center;
+    font-size: 15px;
+    font-family: "Open Sans", sans-serif;
+}
+th {
+    background-color: rgb(178, 218, 194);
+    color: rgb(0, 0, 0);
 }
 .footer {
     background-color: rgb(255, 255, 255);
