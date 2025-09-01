@@ -10,9 +10,15 @@
     <div class="wrapper">
         <div class="menu">
             <ul>
-                <li><a href="pagina-principal.html">Página Principal</a></li>
-                <li><a href="sobre.html">Sobre a clínica</a></li>
-                <li><a href="atendimento.html">Horário de atendimento</a></li>
+                <li>
+                    <a href="pagina-principal.html" class="botao">Página Principal</a>
+                </li>
+                <li>
+                    <a href="sobre.html" class="botao">Sobre a clínica</a>
+                </li>
+                <li>
+                    <a href="atendimento.html" class="botao">Horário de atendimento</a>
+                </li>
             </ul>
         </div>
         <div class="main">
@@ -23,9 +29,32 @@
             </div>
     
             <div class="content">
-                Content
+                <h1>Contato</h1>
+                <h2>Venha nos visitar</h2>
+                <p>Nós estamos está localizados na Rua Cinco de Julho, 205 - Icaraí, Niterói - RJ</p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.1920942354154!2d-43.10633693741907!3d-22.90628454432062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9983fb57118bc9%3A0xdc1bbd8bdb4b3970!2sR.%20Cinco%20de%20Julho%2C%20205%20-%20Icara%C3%AD%2C%20Niter%C3%B3i%20-%20RJ%2C%2024220-111!5e0!3m2!1spt-BR!2sbr!4v1756687880296!5m2!1spt-BR!2sbr" width="400" height="400" style="border: 0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <h2>Nossos contatos</h2>
+                  <p>Você pode falar conosco por esses contatos:
+                  </p>
+                  <p>
+                    (21) 3612-3456 (Telefone)<br>
+                    (21) 99123-4567 (WhatsApp)<br>
+                    contato@clinicapataviva.com
+                  </p>
                 <h2>Fale Conosco</h2>
-                <h3>T</h3>
+                  <form method="post">
+                    <div>
+                       <label>Nome: </label><input type="text" name="name">
+                    </div>
+                    <div>
+                       <label name="email">Email: </label> <input type="email" name="email">
+                    </div>
+                    <div>
+                       <label>Mensagem: </label><textarea name="message"></textarea>
+                    </div>
+                     <button type="submit">Enviar</button>
+                     <button type="reset">Limpar formulário</button>
+                  </form>
             </div>
     
             <div class="footer">
