@@ -69,6 +69,12 @@ ul {
     font-family: "Ubuntu", sans-serif;
     font-size: 25px;
 }
+.content h3 {
+    color: rgb(20, 102, 98);
+    text-align: center;
+    font-family: "Ubuntu", sans-serif;
+    font-size: 20px;
+}
 .content p {
     color:rgb(20, 102, 98);
     text-align: justify;
